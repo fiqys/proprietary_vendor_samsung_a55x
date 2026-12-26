@@ -229,6 +229,7 @@ PRODUCT_PACKAGES += \
     libsecaudioinfo \
     libsecnativefeature \
     libsecril-client \
+    libsecril_wrapper \
     libsemnativecarrierfeature \
     libsemseg \
     libsensorlistener \

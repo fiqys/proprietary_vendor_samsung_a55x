@@ -182,7 +182,8 @@
             <Limit name="measured-frame-rate-3840x2160" range="30-30" />
         </MediaCodec>
         <MediaCodec name="c2.android.mpeg4.encoder" type="video/mp4v-es" update="true">
-            <Limit name="measured-frame-rate-176x144" range="207-234" />
+            <!-- measured [1358-1526] lower-upper [364-3879] median * 1.5 [2164] -->
+            <Limit name="measured-frame-rate-176x144" range="802-1763" />
         </MediaCodec>
         <MediaCodec name="c2.android.vp8.encoder" type="video/x-vnd.on2.vp8" update="true">
             <Limit name="measured-frame-rate-320x240" range="298-302" />

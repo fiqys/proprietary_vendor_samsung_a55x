@@ -246,6 +246,8 @@ $
 25002MegaFon"MegaFon
 
 25016MIATEL"miatel
+
+25020T2 RUS"T2 RUS
 
 25027LETAI"LETAI
 
@@ -294,10 +296,14 @@ Telekom.de"Telekom
 26222sipgate"sipgate
 
 262231&1"1&1
+
+26224eSIM.me"eSIM.me
 
 26226Simsalasim.de"SALA
 
 26601GIBTEL"GIBTEL
+
+26604MCOM GI"MCOM
 
 26801
 vodafone P"voda P
@@ -321,6 +327,8 @@ vodafone P"voda P
 27203IRL - METEOR"METEOR
 
 272053"3
+'
+27221Net Feasa Maritime"NFMarine
 
 27401	IS SIMINN"SIMINN
 
@@ -412,6 +420,8 @@ Telekom.me"T.me
 302150Cogeco"Cogeco
 
 302220TELUS"TELUS
+
+302250Bell"Bell
 
 302270Eastlink"Eastlink
 
@@ -614,6 +624,8 @@ $
 314730TextNow USA"TextNow
 
 314740Ringer"RNGR
+
+314970Popcorn"Popcorn
 
 330110PR Claro"Claro
 
@@ -1002,6 +1014,8 @@ stc Kuwait"stc
 Mobily-KSA"Mobily
 
 42004Zain KSA"Zain KSA
+$
+42010Red Bull Mobile"RedbullM
 
 42202Omantel"Omantel
  
@@ -1029,6 +1043,8 @@ Cellcom IL"Cellcom
 "
 42528Hot Mobile Ltd."Israel
 
+42530SIMPRACY"SIMIOT
+
 42601BATELCO"BATELCO
 
 42602Zain BH"Zain BH
@@ -1055,10 +1071,14 @@ MN MobiCom"MobiCom
 Beeline UZ"Beeline
 
 43405	UZB Ucell"Ucell
+#
+43406Perfectum_CDMA"Per_CDMA
 
 43407UMS-UZB"UMS
 
 43408	UzTelecom"UzTeleco
+$
+43411Perfectum_5G-SA"Per_5GSA
 
 43604	Babilon-M"Babilon
 
@@ -1143,6 +1163,8 @@ $
 45419CSL"CSL
 
 45420CSL"CSL
+
+454384CMI"CMI
 
 45501CTM"CTM
 
@@ -1165,8 +1187,9 @@ $
 45608Metfone"Metfone
 
 45701LAO GSM"LAO GSM
-
-45702BEST TELECOM"BEST
+
+45702
+ETL Mobile"ETL
 
 45703Unitel"UNITEL
 
@@ -1279,6 +1302,8 @@ Banglalink"BL
 51401TLS-TC"TCEL
 
 51402TLS-TT"TT
+ 
+51501Globe Telecom"G Star
 "
 51502Globe Telecom-PH"GLOBE
 
@@ -1382,6 +1407,8 @@ CK KOKANET"KOKANET
 55299PLW PMCI"PMCI
 
 55301TV TTC"TTC
+
+55501Telecom Niue"TN
 
 60201	Orange EG"Orange
 
@@ -1413,8 +1440,8 @@ OOREDOO TN"OOREDOO
 60703Comium"Comium
 
 60704Qcell"QC
-
-60801XXXXXXXXXXXX"Orange
+
+60801	Orange SN"Orange
 
 60802SEN"Free
 
@@ -1455,6 +1482,8 @@ AirtelTigo"ATL-TIGO
 62120Airtel"Airtel
 
 62150Glo NG"glo
+(
+62174Vitel Wireless Nigeria"Vitel
 
 62402	Orange CM"Orange
 !
@@ -1504,6 +1533,10 @@ SO Telesom"Tele
 63730	Som Golis"Golis
 #
 63750Hormuud Telecom"Hormuud
+
+63771SOMTEL"SOMST
+
+63782	SOMTEL 5G"SOMTEL
 
 63790	AMTEL LTD"AMTEL
 
@@ -1522,6 +1555,9 @@ SO Telesom"Tele
 64005Airtel"Airtel
 
 64104UG LMUG"LMUG
+
+64106
+Savanna UG"SFUG
 
 64110
 MTN-UGANDA"MTN_UG
@@ -1562,6 +1598,8 @@ MOZ - mCel"mCel
 65102LS-ETL"ETL
 
 65204BTC"BTC
+
+65310MTN Eswatini"MTN
 
 65501
 VodaCom-SA"Vodacom
@@ -1670,6 +1708,8 @@ TelkomSA-R"Telkom-R
 73007Movistar"Movistar
 
 73008Claro Chile"CHLVT
+
+73009	WOM Chile"WOM
 
 73010	ENTEL PCS"ENTEL
 
@@ -1704,14 +1744,16 @@ TelkomSA-R"Telkom-R
 74404TIGO PY"TIGO
  
 74405PY Personal"Personal
+
+74407NUBICOM"NUBI
 
 74602TELESUR"TELESUR
 
 74603DIGICEL"DIGICEL
 
 74801Antel"Antel
-
-74807Movistar"Movistar
+
+74807TIGO"TIGO
 "
 74810CLARO URUGUAY"CLARO UY
 
@@ -1749,4 +1791,4 @@ Telekom.de"Telekom
 /
 90191AAM World Mobile Netwroks, LLC"WM16
 $
-90198Skylo Technologies"Skylo&Published TS.25 Database 09 March 2026
+90198Skylo Technologies"Skylo'Published TS.25 Database 11 August 2026
