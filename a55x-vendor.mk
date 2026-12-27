@@ -201,7 +201,7 @@ PRODUCT_PACKAGES += \
     lib_SoundAlive_play_plus_ver600 \
     lib_SoundBooster_ver2000 \
     lib_soundaliveresampler \
-    libcryptx \
+    libcrypto-v34 \
     libegis_fp_normal_sensor_test \
     libeis_core \
     libeis_interface \

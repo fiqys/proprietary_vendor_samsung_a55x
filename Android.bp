@@ -548,7 +548,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcryptx",
+    name: "libcrypto-v34",
     owner: "samsung",
     strip: {
         none: true,
@@ -556,7 +556,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libcryptx.so",
+                "proprietary/vendor/lib64/libcrypto-v34.so",
             ],
             shared_libs: [
                 "libc",
@@ -1599,7 +1599,7 @@ cc_prebuilt_library_shared {
                 "libkeymaster4support",
                 "libkeymaster4_1support",
                 "libhidlbase",
-                "libcryptx",
+                "libcrypto-v34",
                 "libbinder_ndk",
                 "libsecril-client",
                 "libhermes",
@@ -2395,7 +2395,7 @@ cc_prebuilt_binary {
                 "libandroid_net",
                 "libcurl",
                 "libssl",
-                "libcryptx",
+                "libcrypto-v34",
                 "libz",
                 "libcutils",
                 "libdl",
