@@ -238,6 +238,7 @@ PRODUCT_PACKAGES += \
     libskeymint10device \
     libskeymint_cli \
     libspatializerparamstorage \
+    libssl-v34 \
     libteecl \
     libuniapi \
     libuniplugin \
