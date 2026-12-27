@@ -40,23 +40,17 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a55x/proprietary/vendor/etc/dqe/hlgLut_Inner_SRGB.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dqe/hlgLut_Inner_SRGB.xml \
     vendor/samsung/a55x/proprietary/vendor/etc/dqe/wcgLut.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dqe/wcgLut.xml \
     vendor/samsung/a55x/proprietary/vendor/etc/floating_feature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/floating_feature.xml \
-    vendor/samsung/a55x/proprietary/vendor/etc/gnss/ca.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/ca.pem \
-    vendor/samsung/a55x/proprietary/vendor/etc/gnss/gps.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.cfg \
-    vendor/samsung/a55x/proprietary/vendor/etc/gnss/gps.debug.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.debug.cfg \
-    vendor/samsung/a55x/proprietary/vendor/etc/gnss/gps.issuetracker.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.issuetracker.cfg \
     vendor/samsung/a55x/proprietary/vendor/etc/hdr_samsung_mx.key:$(TARGET_COPY_OUT_VENDOR)/etc/hdr_samsung_mx.key \
     vendor/samsung/a55x/proprietary/vendor/etc/init.insmod.vendor_dlkm.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.vendor_dlkm.cfg \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.baseband.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.baseband.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.exynos.wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.exynos.wifi.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.fingerprint.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.fingerprint.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.gps.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rc \
-    vendor/samsung/a55x/proprietary/vendor/etc/init/init.gps.rose.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rose.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.nfc.samsung.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.nfc.samsung.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.sensorhub.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.sensorhub.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.vendor.onebinary.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.onebinary.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/init.vendor.rilcommon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.rilcommon.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/teegris.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/teegris.rc \
-    vendor/samsung/a55x/proprietary/vendor/etc/init/vendor.samsung.hardware.gnss-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.gnss-service.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/vendor.samsung.rilchip.slsi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rilchip.slsi.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/vendor.samsung.rild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.rild.rc \
     vendor/samsung/a55x/proprietary/vendor/etc/init/wifi.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wifi.rc \
@@ -125,8 +119,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a55x/proprietary/vendor/firmware/dax_param.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dax_param.bin \
     vendor/samsung/a55x/proprietary/vendor/firmware/default_configuration.flm.cfg.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/default_configuration.flm.cfg.bin \
     vendor/samsung/a55x/proprietary/vendor/firmware/dolby.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/dolby.bin \
-    vendor/samsung/a55x/proprietary/vendor/firmware/gnss/firmware_signed_a55xnaxx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gnss/firmware_signed_a55xnaxx.bin \
-    vendor/samsung/a55x/proprietary/vendor/firmware/gnss/firmware_signed_a55xnsxx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gnss/firmware_signed_a55xnsxx.bin \
     vendor/samsung/a55x/proprietary/vendor/firmware/icc_profile.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/icc_profile.bin \
     vendor/samsung/a55x/proprietary/vendor/firmware/lc3dec.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/lc3dec.bin \
     vendor/samsung/a55x/proprietary/vendor/firmware/lc3enc.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/lc3enc.bin \
@@ -185,7 +177,6 @@ PRODUCT_PACKAGES += \
     libEGL_samsung \
     libGLESv1_CM_samsung \
     libGLESv2_samsung \
-    gnss_aidl_lib \
     camera.s5e8845 \
     vulkan.samsung \
     libHDRMetaGenerator \
@@ -244,7 +235,6 @@ PRODUCT_PACKAGES += \
     libuniplugin \
     libuuid_vendor \
     libvpl \
-    libwrappergps \
     sensors.inputvirtual \
     sensors.sensorhub \
     libaudioeffectoffload \
@@ -253,7 +243,6 @@ PRODUCT_PACKAGES += \
     libswdap \
     libswspatializer \
     vendor.samsung.hardware.biometrics.fingerprint-V1-ndk \
-    vendor.samsung.hardware.gnss-V3-ndk \
     vendor.samsung.hardware.radio-V1-ndk \
     vendor.samsung.hardware.radio.bridge-V1-ndk \
     vendor.samsung.hardware.radio.channel-V1-ndk \
@@ -267,13 +256,26 @@ PRODUCT_PACKAGES += \
     com.google.android.widevine.nonupdatable \
     vendor.samsung.hardware.radio_manifest_2_34.xml \
     vendor.samsung.hardware.sehradio_manifest_2_34.xml \
-    gps \
-    gpsd_K44 \
     rild \
-    vendor.samsung.hardware.gnss-service \
     init.insmod \
     tzdaemon \
     tzts_daemon
 
 PRODUCT_PACKAGES += \
     vendor_Khronos_OpenCL_vendors_samsung_icd
+
+PRODUCT_COPY_FILES += \
+    vendor/samsung/a55x/proprietary/vendor/etc/gnss/ca.pem:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/ca.pem \
+    vendor/samsung/a55x/proprietary/vendor/etc/gnss/gps.rose.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gnss/gps.rose.cfg \
+    vendor/samsung/a55x/proprietary/vendor/etc/init/init.gps.rose.apex.sh.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.gps.rose.apex.sh.rc \
+    vendor/samsung/a55x/proprietary/vendor/etc/init/vendor.samsung.hardware.gnss.lsi.rose-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.samsung.hardware.gnss.lsi.rose-service.rc \
+    vendor/samsung/a55x/proprietary/vendor/firmware/gnss/firmware_signed_a55xnaxx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gnss/firmware_signed_a55xnaxx.bin \
+    vendor/samsung/a55x/proprietary/vendor/firmware/gnss/firmware_signed_a55xnsxx.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gnss/firmware_signed_a55xnsxx.bin
+
+PRODUCT_PACKAGES += \
+    gnss_aidl_lib \
+    libwrappergps \
+    vendor.samsung.hardware.gnss-V3-ndk \
+    gps.rose \
+    gpsd_K44 \
+    vendor.samsung.hardware.gnss.lsi.rose-service

@@ -1,0 +1,5 @@
+service sec_gnss_service /vendor/bin/vendor.samsung.hardware.gnss.lsi.rose-service
+    override
+    class main
+    user system
+    group system gps

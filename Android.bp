@@ -87,41 +87,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "gnss_aidl_lib",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/gnss_aidl_lib.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libutils",
-                "liblog",
-                "android.hardware.gnss.measurement_corrections@1.0",
-                "android.hardware.gnss.visibility_control@1.0",
-                "android.hardware.gnss@2.1",
-                "android.hardware.gnss@2.0",
-                "android.hardware.gnss@1.1",
-                "android.hardware.gnss@1.0",
-                "android.hardware.gnss-V3-ndk",
-                "vendor.samsung.hardware.gnss-V3-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "camera.s5e8845",
     owner: "samsung",
     strip: {
@@ -1800,36 +1765,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libwrappergps",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libwrappergps.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libsecril-client",
-                "libhardware_legacy",
-                "libbinder",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "sensors.inputvirtual",
     owner: "samsung",
     strip: {
@@ -2065,31 +2000,6 @@ cc_prebuilt_library_shared {
         android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/vendor.samsung.hardware.biometrics.fingerprint-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.samsung.hardware.gnss-V3-ndk",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.samsung.hardware.gnss-V3-ndk.so",
             ],
             shared_libs: [
                 "libbinder_ndk",
@@ -2395,47 +2305,6 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "gps",
-    owner: "samsung",
-    src: "proprietary/vendor/bin/hw/gps.sh",
-    filename: "gps.sh",
-    sub_dir: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "gpsd_K44",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/gpsd_K44",
-            ],
-            shared_libs: [
-                "libc++",
-                "liblog",
-                "libm",
-                "libandroid_net",
-                "libcurl",
-                "libssl",
-                "libcrypto-v34",
-                "libz",
-                "libcutils",
-                "libdl",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "rild",
     owner: "samsung",
@@ -2453,43 +2322,6 @@ cc_prebuilt_binary {
                 "libc",
                 "libm",
                 "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.samsung.hardware.gnss-service",
-    owner: "samsung",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.samsung.hardware.gnss-service",
-            ],
-            shared_libs: [
-                "libc++",
-                "libbase",
-                "libcutils",
-                "libbinder_ndk",
-                "libutils",
-                "libsensorndkbridge",
-                "android.frameworks.sensorservice-V1-ndk",
-                "android.hardware.gnss-V3-ndk",
-                "vendor.samsung.hardware.gnss-V3-ndk",
-                "libm",
-                "libdl",
-                "liblog",
-                "libz",
-                "libssl",
-                "libcrypto",
-                "libc",
             ],
         },
     },
@@ -2565,4 +2397,169 @@ install_symlink {
     soc_specific: true,
     installed_location: "Khronos/OpenCL/vendors/samsung.icd",
     symlink_target: "/vendor/etc/Khronos/OpenCL/samsung.icd",
+}
+
+cc_prebuilt_library_shared {
+    name: "gnss_aidl_lib",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/gnss_aidl_lib.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "android.hardware.gnss.measurement_corrections@1.0",
+                "android.hardware.gnss.visibility_control@1.0",
+                "android.hardware.gnss@2.1",
+                "android.hardware.gnss@2.0",
+                "android.hardware.gnss@1.1",
+                "android.hardware.gnss@1.0",
+                "android.hardware.gnss-V3-ndk",
+                "vendor.samsung.hardware.gnss-V3-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libwrappergps",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libwrappergps.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libsecril-client",
+                "libhardware_legacy",
+                "libbinder",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.samsung.hardware.gnss-V3-ndk",
+    owner: "samsung",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.samsung.hardware.gnss-V3-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "gps.rose",
+    owner: "samsung",
+    src: "proprietary/vendor/bin/gps.rose.sh",
+    filename: "gps.rose.sh",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "gpsd_K44",
+    owner: "samsung",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/gpsd_K44",
+            ],
+            shared_libs: [
+                "libc++",
+                "liblog",
+                "libm",
+                "libandroid_net",
+                "libcurl",
+                "libssl-v34",
+                "libcrypto-v34",
+                "libz",
+                "libcutils",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.samsung.hardware.gnss.lsi.rose-service",
+    owner: "samsung",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/vendor.samsung.hardware.gnss.lsi.rose-service",
+            ],
+            shared_libs: [
+                "libc++",
+                "libbase",
+                "libcutils",
+                "libbinder_ndk",
+                "libutils",
+                "libsensorndkbridge",
+                "android.frameworks.sensorservice-V1-ndk",
+                "android.hardware.gnss-V3-ndk",
+                "vendor.samsung.hardware.gnss-V3-ndk",
+                "libm",
+                "libdl",
+                "liblog",
+                "libz",
+                "libssl",
+                "libcrypto",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
 }

@@ -1,5 +1,5 @@
 # GPS daemon
-service gpsd /vendor/bin/hw/gps.sh
+service gpsd /vendor/bin/gps.rose.sh
     class main
     user gps
     group system inet net_raw wakelock radio
